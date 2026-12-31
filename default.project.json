@@ -1,0 +1,21 @@
+{
+	"name": "SmashAnEgg",
+	"tree": {
+		"$className": "DataModel",
+		"ReplicatedStorage": {
+			"Config": { "$path": "src/ReplicatedStorage/Config" },
+			"Shared": { "$path": "src/ReplicatedStorage/Shared" }
+		},
+		"ServerScriptService": {
+			"Main": { "$path": "src/ServerScriptService/Main.server.luau" },
+			"Services": { "$path": "src/ServerScriptService/Services" }
+		},
+		"ServerStorage": { "Builders": { "$path": "src/ServerStorage/Builders" } },
+		"StarterPlayer": {
+			"StarterPlayerScripts": {
+				"Main": { "$path": "src/StarterPlayer/StarterPlayerScripts/Main.client.luau" },
+				"Controllers": { "$path": "src/StarterPlayer/StarterPlayerScripts/Controllers" }
+			}
+		}
+	}
+}

@@ -1,0 +1,15 @@
+return {
+	["Machine.Title"] = "SMASH!",
+	["Pad.Here"] = "SMASH HERE!",
+	["Floor.Meadow"] = "MEADOW",
+	["Floor.Savanna"] = "SAVANNA",
+	["Floor.Jungle"] = "JUNGLE",
+	["Floor.Desert"] = "DESERT",
+	["Stand.Forge"] = "FORGE",
+	["Stand.Sell"] = "SELL",
+	["Board.Rarest"] = "RAREST CATCH",
+	["Board.Force"] = "FORCE",
+	["Board.Cash"] = "CASH",
+	["Board.Soon"] = "COMING SOON",
+	["Plot.Free"] = "FREE BASE",
+}

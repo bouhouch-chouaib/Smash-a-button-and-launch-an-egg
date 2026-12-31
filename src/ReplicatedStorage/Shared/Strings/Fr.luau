@@ -1,0 +1,15 @@
+return {
+	["Machine.Title"] = "FRAPPE !",
+	["Pad.Here"] = "FRAPPE ICI !",
+	["Floor.Meadow"] = "PRAIRIE",
+	["Floor.Savanna"] = "SAVANE",
+	["Floor.Jungle"] = "JUNGLE",
+	["Floor.Desert"] = "DÉSERT",
+	["Stand.Forge"] = "FORGE",
+	["Stand.Sell"] = "VENTE",
+	["Board.Rarest"] = "PLUS RARE",
+	["Board.Force"] = "FORCE",
+	["Board.Cash"] = "ARGENT",
+	["Board.Soon"] = "BIENTÔT",
+	["Plot.Free"] = "BASE LIBRE",
+}
