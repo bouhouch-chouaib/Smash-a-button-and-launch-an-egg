@@ -1,0 +1,15 @@
+{
+	"name": "SmashAnEgg-Prototype",
+	"tree": {
+		"$className": "DataModel",
+		"Workspace": {
+			"$properties": { "StreamingEnabled": false, "FallenPartsDestroyHeight": -200 }
+		},
+		"Lighting": {
+			"$properties": { "ClockTime": 14, "Brightness": 2.5, "GlobalShadows": true, "Ambient": [0.45, 0.45, 0.5], "OutdoorAmbient": [0.55, 0.55, 0.6] }
+		},
+		"ReplicatedStorage": { "Shared": { "$path": "src/shared" } },
+		"ServerScriptService": { "Server": { "$path": "src/server" } },
+		"StarterPlayer": { "StarterPlayerScripts": { "Client": { "$path": "src/client" } } }
+	}
+}

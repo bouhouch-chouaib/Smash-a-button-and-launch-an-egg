@@ -1,0 +1,7 @@
+*.rbxl
+*.rbxlx
+*.lock
+sourcemap.json
+__pycache__/
+.studio-push/
+.local/
